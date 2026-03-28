@@ -69,10 +69,14 @@ Retail transactional dataset containing purchase records.
 ## 📸 Project Screenshots
 
 ### Top Selling Products
+<img width="870" height="454" alt="image" src="https://github.com/user-attachments/assets/3d53a83e-cc52-4af5-a2a0-8edd19700345" />
+
 
 ![Top Products](top_products.png)
 
 ### Product Combinations
+<img width="1124" height="469" alt="image" src="https://github.com/user-attachments/assets/90827672-af73-4be8-aab9-13ea070369d2" />
+
 
 ![Combinations](product_combinations.png)
 
